@@ -1,10 +1,6 @@
-jobs = ["PAYROLL", "BILLING", "REPORTS"]
+jobs = ["PAYROLL", "BILLING", "REPORTS", "EOD", "MOD"]
 print("Before append",jobs)
 jobs.append("BACKUP")
-print("After append-2",jobs)
-jobs.append("MOD")
-print("After append-3",jobs)
-jobs.append("EOD")
 print("After append-4",jobs)
 jobs.remove("REPORTS")
 print("After remove-1",jobs)
@@ -12,5 +8,3 @@ print("Count:", len(jobs))
 print("First:", jobs[0])
 print("Last:", jobs[-1])
 print("Job -2:", jobs[-2])
-n=4-3
-print("Job n:", jobs[n])
