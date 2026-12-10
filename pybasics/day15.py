@@ -1,7 +1,3 @@
-# day15.py — transcribed from Charan's work-laptop photos, Dec 10, 2026
-# His own code, not new code. Copy to mftoai/pybasics/ on the PC laptop and push from there only.
-# Note: closing bracket on line 2 and the exact dash count on the separator line
-# were at the photo edge; transcribed as read, verified to run here.
 ### SET
 job_codes = ["JOB1", "JOB2", "JOB1", "JOB3", "JOB2", "JOB1", "JOB8", "JOB88", "JOB77", "JOB66"]
 print("List          :", job_codes, "count:", len(job_codes))

@@ -1,5 +1,3 @@
-# day17.py — transcribed from Charan's work-laptop photo, Dec 10, 2026
-# His own code, not new code. Copy to mftoai/pybasics/ on the PC laptop and push from there only.
 import datetime
 import requests
 

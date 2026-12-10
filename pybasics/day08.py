@@ -1,5 +1,3 @@
-# day08.py — transcribed from Charan's work-laptop photo, Dec 8, 2026
-# His own code, not new code. Copy to mftoai/pybasics/ on the PC laptop and push from there only.
 def calculate_tax(price):
     return price * 0.13
 

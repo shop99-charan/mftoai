@@ -1,5 +1,3 @@
-# day10.py — transcribed from Charan's work-laptop photo, Dec 8, 2026
-# His own code, not new code. Copy to mftoai/pybasics/ on the PC laptop and push from there only.
 code = " abc-123 "
 clean = code.strip().upper().replace("-", "")
 code1=[" abc-123 ","def 456"," GHI-789 ","jkl-012"," mno345 "]
