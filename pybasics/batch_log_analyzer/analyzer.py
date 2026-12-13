@@ -7,6 +7,3 @@ def parse_line(line):
         return {"job": parts[0], "status": "No status available"}
     else:
         return {"job": parts[0], "status": parts[1]}
-
-row = parse_line("PAYROLL OK")
-print(row)
