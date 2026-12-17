@@ -8,7 +8,7 @@
 
 - **Personal PC (only machine that pushes to GitHub):** Python 3.14.3, VS Code, Git 2.56.1.2 with VS Code as Git's default editor. Repo: `shop99-charan/mftoai`.
 - **Work laptop:** VS Code + Python, but no Muse access, and **never push code from the work laptop to outside GitHub** — enterprise policy violation. Work-laptop days are validated by test cases + quiz in the Phase-1 Python chat, plus a photo of the screen if work policy allows it.
-- **Folder structure (both laptops, same names):** `mftoai/python-30/day01.py`, `day02.py`, and so on. Keep filenames identical so work and personal copies stay in sync.
+- **Folder structure (both laptops, same names):** `mftoai/pybasics/day01.py`, `day02.py`, and so on. Keep filenames identical so work and personal copies stay in sync.
 - **Day 30 gate and final project (Days 26-30):** personal laptop only, with full code check. No pass on work-laptop validation alone.
 
 ## Checkpoint pass rule (Days 7, 14, 21)
@@ -21,7 +21,7 @@ A checkpoint day counts as passed only if all three are true: (1) the program ru
 
 Rule for all 30 days: **write code yourself first, no Copilot generation.** Copilot for explanation *after* you tried is fine. If you copy-paste a solution, the day does not count.
 
-Setup (Day 0, 30 min, before Day 1): Install Python 3.12+ (personal PC is on 3.14.3), VS Code + Python extension, Git with VS Code as Git's default editor, create folder `python-30`, create venv. Windows commands:
+Setup (Day 0, 30 min, before Day 1): Install Python 3.12+ (personal PC is on 3.14.3), VS Code + Python extension, Git with VS Code as Git's default editor, create folder `pybasics`, create venv. Windows commands:
 ```
 python --version
 python -m venv venv
@@ -1232,6 +1232,8 @@ None
 
 ### Day 27 — Project Day 2
 
+> **Adaptation note (added Dec 17, 2026, at Charan's approval):** Charan's actual project path differs from the plan below, and the adapted version is what gets checked. Day 26 closed in `pybasics/batch_log_analyzer/` (analyzer.py with `parse_line`, sample.log with PAYROLL-style lines). Day 27 was built instead as `day27.py` in a separate folder, `pybasics/batch_log_analyzer_day2/`, reading `sample2.log` with JOB-ID lines and lowercase statuses (`JOB-123 ok`, `JOB-123 failed`, plus no-status `JOB-998` lines and a blank line). It uses split lines, not regex — regex is not required when each line is exactly "job status". Buckets are ok / failed / na, with blank lines skipped and counted separately, and a missing input file handled with a friendly message. Day 27 closed Dec 16, 2026 after fixing a duplicated-`elif` bug that counted no-status lines as ok. Day 28 therefore stays in `batch_log_analyzer_day2/`: add `report.json` output of the per-job summary (blank count printed separately, not in the JSON) and 3 pytest tests locking in the Day 27 bugs (no-status counts as na, blank line skipped, write_report round-trip). Reuniting the two project folders is deferred to Day 29 polish/README, so each day changes one thing at a time.
+
 **Goal:** By end of day, you can build the core of your project: read the input file, process it with functions or classes, and handle errors without crashing.
 
 **Syntax:** No new syntax today. You are combining file reading (Day 11/12), functions (Day 8), dictionaries (Day 4), classes (Day 19/20), regex (Day 24), and `try` / `except` (Day 13). If you need a reminder, re-read that day's Syntax section.
@@ -1341,7 +1343,7 @@ The sample input and output here are illustrative, from the Day 27 teaching valu
 1. Clean your code: remove any test prints, unused variables, and commented-out code. Make sure every function has a clear name and every variable name says what it holds.
 2. Finish the README: what the project does, how to run it (the exact command), sample input, and sample output. A stranger should be able to run it from the README alone.
 3. Run `pytest` one last time and check it still says `3 passed` (or more, if you wrote more tests).
-4. Commit + push to GitHub from your personal laptop only — never from the work laptop. The repo is `shop99-charan/mftoai`, folder `mftoai/python-30/` (or a project folder inside it). Check on github.com that the files are there after the push.
+4. Commit + push to GitHub from your personal laptop only — never from the work laptop. The repo is `shop99-charan/mftoai`, folder `mftoai/pybasics/` (or a project folder inside it). Check on github.com that the files are there after the push.
 
 **Check:** The code is clean, the README lets a stranger run the project, `pytest` passes, and the files are visible on GitHub after the push from your personal laptop. You can explain, in your own words, what each file in the project does.
 
