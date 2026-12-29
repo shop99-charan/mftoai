@@ -12,6 +12,33 @@ Contains the main analyzer functions:
 
 Running `python analyzer_day29.py` reads `sample2.log`, creates `report.json`, and prints the summary.
 
+## sample2.log
+JOB-123 ok
+JOB-998
+JOB-4567 ok
+JOB-123 failed
+
+JOB-998
+
+## report.json
+{
+  "JOB-123": {
+    "ok": 1,
+    "failed": 1,
+    "na": 0
+  },
+  "JOB-998": {
+    "ok": 0,
+    "failed": 0,
+    "na": 2
+  },
+  "JOB-4567": {
+    "ok": 1,
+    "failed": 0,
+    "na": 0
+  }
+}
+
 ## test_analyzer_day29.py
 
 Contains pytest tests for the three analyzer functions:
@@ -25,3 +52,6 @@ Run the tests - test_analyzer_day29.py from day29 folder:
 ```powershell
 python -m pytest -v
 ```
+
+Note:
+This day29 folder is the final version; batch_log_analyzer/ and batch_log_analyzer_day2/ are earlier drafts

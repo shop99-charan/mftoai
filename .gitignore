@@ -1,4 +1,5 @@
 pybasics/gemini_usage.log
+**/__pycache__/
 pybasics/batch_log_analyzer/__pycache__/analyzer.cpython-314.pyc
 pybasics/batch_log_analyzer_day2/__pycache__/analyzer.cpython-314.pyc
 pybasics/batch_log_analyzer_day2/__pycache__/analyzer2.cpython-314.pyc
