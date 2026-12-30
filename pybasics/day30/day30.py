@@ -4,6 +4,7 @@ import json
 def mean_salary(records):
     total_sal = {}
     count = {}
+    summary = {}
 
     for row in records:
         strDept = row["dept"]
@@ -16,10 +17,8 @@ def mean_salary(records):
         total_sal[strDept] += fSal
         count[strDept] += 1
 
-        summary = {}
-
-        for strDept in total_sal:
-            summary[strDept] = total_sal[strDept] / count[strDept]
+    for strDept in total_sal:
+        summary[strDept] = total_sal[strDept] / count[strDept]
 
     return summary
 
