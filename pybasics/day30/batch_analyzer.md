@@ -1,6 +1,8 @@
-Batch Log Analyzer
+# Day 29 - Batch Log Analyzer
 
 This project reads batch log lines, groups them by job name, counts their statuses, and writes the summary to `report.json`.
+
+## analyzer_day29.py
 
 Contains the main analyzer functions:
 
@@ -8,9 +10,9 @@ Contains the main analyzer functions:
 - `count_statuses(lines)` counts `ok`, `failed`, and `na` results for each job.
 - `write_report(summary, filename)` writes the summary dictionary to a JSON file.
 
-Running `python analyze` reads `sample.log`, creates `report.json`, and prints the summary.
+Running `python analyzer_day29.py` reads `sample2.log`, creates `report.json`, and prints the summary.
 
-## sample.log
+## sample2.log
 JOB-123 ok
 JOB-998
 JOB-4567 ok
@@ -36,3 +38,5 @@ JOB-998
     "na": 0
   }
 }
+
+Note that 'JOB-998' is a job but has no completion status. Without a completion status, it either crashes the parser or silently counts as ok. To handle this scenario, 'na' was added.
